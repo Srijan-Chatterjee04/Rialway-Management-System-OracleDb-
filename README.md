@@ -1,12 +1,13 @@
 Railway Management System (Java + Oracle Database)
-Project Overview:-
+Project Overview
 
-This is a console-based Railway Management System developed in Java using JDBC and Oracle Database.
-It allows users to register, log in, view available trains, book tickets, and cancel bookings.
-The system also includes an admin module for managing trains and viewing all booked tickets.
+The Railway Management System is a console-based Java application built using JDBC and Oracle Database.
+It provides an efficient and organized way to manage train bookings, allowing both users and administrators to interact with the system through a simple text-based interface.
 
- Features:-
- User Features-
+Users can register, log in, view trains, book tickets, and cancel bookings, while administrators can add or delete trains and view all ticket records.
+
+Key Features
+User Module
 
 Register a new account
 
@@ -20,7 +21,7 @@ Cancel booked tickets
 
 Logout from the session
 
-Admin Features-
+Admin Module
 
 Login as admin
 
@@ -31,3 +32,27 @@ Delete existing trains
 View all booked tickets
 
 Return to main menu
+
+Highlights
+
+Role-based access (Admin and User modes)
+
+CRUD operations implemented using JDBC
+
+Maintains data integrity through relational database design
+
+Modular, object-oriented structure
+
+Compatible with Oracle Database (19c/21c)
+
+Simple and clear console-based user interface
+
+Technologies Used
+
+Java (JDK 17 or higher)
+
+JDBC
+
+Oracle Database
+
+SQL
